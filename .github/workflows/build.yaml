@@ -2,7 +2,7 @@ name: Build image
 
 on:
   push:
-    branches: [main, 2026, prod]
+    branches: [main, 2026, test, prod]
   pull_request:
     branches: [ main ]
 

@@ -14,3 +14,6 @@ components:
           value: 'https://jltydtjcwbpnbkixfekb.supabase.co/'
         - name: 'PREFIX_SUPABASE_PUBLISHABLE_KEY'
           value: 'sb_publishable_Nu6Qxges9LIW19cGaU08mA_Kf7UX8mU' #TODO move to a secret
+
+# Step 1 of the v2 migration: Argo CD keeps every object (Prune=false) before the switch to the v2 header.
+migrateToV2: true
