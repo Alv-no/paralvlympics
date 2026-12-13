@@ -8,7 +8,7 @@ spec:
       type: container
       image:
         repository: ghcr.io/alv-no/paralvlympics
-        tag: sha-23ce9f6
+        tag: sha-dd2991b
       config:
         expose:
           - port: 80
